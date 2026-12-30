@@ -14,49 +14,13 @@ redirect_from:
 <section class="home-hero" aria-labelledby="home-intro-title">
   <h1 id="home-intro-title" class="home-hero__title">About me.</h1>
   <div class="home-hero__copy">
-    <p class="home-hero__lead">I study how multimodal decision systems can learn reliably and improve continuously in the real world.</p>
-    <p>Hi, I am a third-year master's student in the Department of Automation at Tsinghua University. My work follows a closed learning loop: constructing long-tail data, learning grounded reward signals, and post-training agents through failure feedback and interaction.</p>
-    <p>I am particularly interested in autonomous driving and embodied intelligence. I also explore quantitative research as an independent application of the same discipline: forming hypotheses from data and making decisions under uncertainty.</p>
-    <p class="home-hero__belief">I believe complex systems become understandable when their patterns are observed rigorously. Good data, explicit feedback, and careful statistical analysis turn those observations into better decisions.</p>
-    <p class="home-hero__contact">Feel free to reach out for discussion or collaboration.</p>
+    <p class="home-hero__lead">I am a master's student at Tsinghua University.</p>
+    <p>My main research directions are autonomous driving and decision making. My work follows a closed learning loop: constructing long-tail data, learning grounded reward signals, and training agents through failure feedback and interaction.</p>
   </div>
   <a class="home-hero__jump" href="#publications">
     <span>Selected work</span>
     <span aria-hidden="true">↓</span>
   </a>
-</section>
-
-<section class="research-ledger reveal" aria-labelledby="research-ledger-title">
-  <div class="research-ledger__heading">
-    <p class="section-kicker">RESEARCH THREADS</p>
-    <div class="research-ledger__summary">
-      <h2 id="research-ledger-title">From data and feedback to better decisions.</h2>
-      <p>Across my work, the same question recurs: how can a system encounter failures, receive grounded feedback, and become more reliable after each iteration?</p>
-    </div>
-  </div>
-  <ol class="research-ledger__list">
-    <li>
-      <span class="research-ledger__index">01</span>
-      <div>
-        <h3>Long-tail learning</h3>
-        <p>Constructing challenging data and scenarios for robust decision-making.</p>
-      </div>
-    </li>
-    <li>
-      <span class="research-ledger__index">02</span>
-      <div>
-        <h3>Multimodal evaluation</h3>
-        <p>Learning richer reward signals from visual context, rules, and intent.</p>
-      </div>
-    </li>
-    <li>
-      <span class="research-ledger__index">03</span>
-      <div>
-        <h3>Post-training agents</h3>
-        <p>Making VLA systems improve through failure feedback and interaction.</p>
-      </div>
-    </li>
-  </ol>
 </section>
 
 <div class="section-intro reveal">
