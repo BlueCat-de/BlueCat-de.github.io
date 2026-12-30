@@ -25,13 +25,13 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Qimao Chen (陈其茂)"
   avatar           : "images/me.jpg"
-  bio              : 
+  bio              : "MLLM / Decision Intelligence"
   location         : "Beijing, China"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=cb7JpWQAAAAJ"
   email            : "chenqimao8@gmail.com"
-  wechat           : 
+  wechat           : "omorrow0-0"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
